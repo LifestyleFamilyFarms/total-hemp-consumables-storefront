@@ -6036,14 +6036,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:19.0.0":
-  version: 19.0.0
-  resolution: "react-dom@npm:19.0.0"
+"react-dom@npm:19.0.4":
+  version: 19.0.4
+  resolution: "react-dom@npm:19.0.4"
   dependencies:
     scheduler: ^0.25.0
   peerDependencies:
-    react: ^19.0.0
-  checksum: 009cc6e575263a0d1906f9dd4aa6532d2d3d0d71e4c2b7777c8fe4de585fa06b5b77cdc2e0fbaa2f3a4a5e5d3305c189ba152153f358ee7da4d9d9ba5d3a8975
+    react: ^19.0.4
+  checksum: 80fd99613fc7d315651d4075300d4145a6e7aa495ddcc79cfd1fbf3e37681cb61a428e8b63d83eca1e6cdd719f498de05aec140541d676efece46fc8008222ca
   languageName: node
   linkType: hard
 
@@ -6115,10 +6115,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.0.0":
-  version: 19.0.0
-  resolution: "react@npm:19.0.0"
-  checksum: 86de15d85b2465feb40297a90319c325cb07cf27191a361d47bcfe8c6126c973d660125aa67b8f4cbbe39f15a2f32efd0c814e98196d8e5b68c567ba40a399c6
+"react@npm:19.0.4":
+  version: 19.0.4
+  resolution: "react@npm:19.0.4"
+  checksum: 7527d9e272250dd119cb94c46957b66238443b2850665ef7a5376ce4b4ce5684cfae20aed47c55eca6609d66ef5c611fe496fa762b1c2d24c232828aeefbad29
   languageName: node
   linkType: hard
 
@@ -7147,9 +7147,9 @@ __metadata:
     postcss: ^8.4.47
     prettier: ^2.8.8
     qs: ^6.12.1
-    react: 19.0.0
+    react: 19.0.4
     react-country-flag: ^3.1.0
-    react-dom: 19.0.0
+    react-dom: 19.0.4
     react-resizable-panels: ^3.0.5
     server-only: ^0.0.1
     sharp: ^0.34.5
